@@ -34,4 +34,4 @@ Based in Cebu, Philippines. I work remotely with teams anywhere.
 - **Sep 2026 – now · Contributed to** Exybit AI (redesign and plugins), BIR invoicing (I lead the Phase 1 build) and Solar Loop Simulator (launch work).
 - **Now · Personal projects.** Alumni Homecoming, Headroom, Glassbox, mark-kit and Loadout; planning desktop-buddy and beaconlink.
 
-Open to full-time roles and freelance projects. Say hello at contact@marksaraus.com.
+Open to full-time roles and freelance projects, on my own or with the Exybit team. Say hello at contact@marksaraus.com.
